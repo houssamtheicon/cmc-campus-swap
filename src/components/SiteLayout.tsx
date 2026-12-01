@@ -55,7 +55,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
             <p className="text-sm text-secondary">Marketplace étudiante · CMC Laâyoune</p>
           </div>
           <p dir="rtl" className="text-sm text-secondary">بين الطلبة، لوازم كتدور 🔁</p>
-          <p className="text-xs text-secondary">Projet étudiant — annonces fictives à titre d'exemple.</p>
+          <p className="text-xs text-secondary">Projet étudiant.</p>
         </div>
       </footer>
     </div>
